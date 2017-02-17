@@ -1,0 +1,1 @@
+Please read [this introductory blog post](https://ctrl.blog/entry/edgedeflector-default-browser) if you're interested in why I created EdgeDeflector and my opinions on Microsoft Edge being forced upon users despite their _default web browser_ setting saying they prefer another browser.
