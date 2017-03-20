@@ -1,3 +1,9 @@
+## Using the uninstaller
+
+Start it.
+
+## Manually
+
 Delete the `EdgeDeflector.exe` file.
 
 Remove the following entries from the system registry:
