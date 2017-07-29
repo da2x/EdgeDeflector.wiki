@@ -1,6 +1,8 @@
+You can uninstall EdgeDeflector just like any other program from the Windows Settings app: Apps: Apps and features, searching for “EdgeDeflector” in the list, and clicking the Uninstall button. This will run the uninstaller.
+
 ## Using the uninstaller
 
-Start it.
+Run `EdgeDeflector_uninstall.exe` from the `Program Files/EdgeDeflector/` folder on your system.
 
 ## Manually
 
