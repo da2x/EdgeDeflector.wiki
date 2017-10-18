@@ -1,6 +1,6 @@
 Links hardcoded to open in Microsoft Edge should now open in your default web browser!
 
-You can learn more about EdgeDeflector’s work to [preserve user choice for web browsers](https://ctrl.blog/entry/edgedeflector-default-browser).
+You can learn more about EdgeDeflector’s work to [preserve user choice for web browsers](https://www.ctrl.blog/entry/edgedeflector-default-browser).
 
 ## Troubleshooting
 
